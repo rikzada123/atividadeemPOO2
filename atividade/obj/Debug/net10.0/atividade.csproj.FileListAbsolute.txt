@@ -1,0 +1,14 @@
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\bin\Debug\net10.0\atividade.exe
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\bin\Debug\net10.0\atividade.deps.json
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\bin\Debug\net10.0\atividade.runtimeconfig.json
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\bin\Debug\net10.0\atividade.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\bin\Debug\net10.0\atividade.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.AssemblyInfoInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.AssemblyInfo.cs
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.csproj.CoreCompileInputs.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\refint\atividade.dll
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.pdb
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\atividade.genruntimeconfig.cache
+C:\Users\umbom\OneDrive\Área de Trabalho\HENRIQUE\c#\atividade\obj\Debug\net10.0\ref\atividade.dll
